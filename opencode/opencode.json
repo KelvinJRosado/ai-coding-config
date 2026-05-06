@@ -1,0 +1,94 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "autoupdate": "notify",
+  "formatter": true,
+  "lsp": true,
+  "compaction": {
+    "auto": true,
+    "prune": true
+  },
+  "default_agent": "plan",
+  "enabled_providers": ["opencode-go", "ollama"],
+  "model": "opencode-go/deepseek-v4-pro",
+  "small_model": "opencode-go/deepseek-v4-flash",
+  "agent": {
+    "plan": {
+      "model": "opencode-go/glm-5.1"
+    },
+    "build": {
+      "model": "opencode-go/deepseek-v4-pro"
+    },
+    "compaction": {
+      "model": "opencode-go/deepseek-v4-pro"
+    },
+    "explore": {
+      "model": "opencode-go/deepseek-v4-flash"
+    },
+    "general": {
+      "model": "opencode-go/deepseek-v4-pro"
+    },
+    "summary": {
+      "model": "opencode-go/deepseek-v4-flash"
+    },
+    "title": {
+      "model": "opencode-go/deepseek-v4-flash"
+    }
+  },
+  "provider": {
+    "ollama": {
+      "models": {
+        "gemma4:31b-cloud": {
+          "_launch": true,
+          "name": "gemma4:31b-cloud"
+        },
+        "glm-5:cloud": {
+          "_launch": true,
+          "limit": {
+            "context": 202752,
+            "output": 131072
+          },
+          "name": "glm-5:cloud"
+        },
+        "kimi-k2.6:cloud": {
+          "_launch": true,
+          "limit": {
+            "context": 262144,
+            "output": 262144
+          },
+          "name": "kimi-k2.6:cloud"
+        },
+        "minimax-m2.7:cloud": {
+          "_launch": true,
+          "limit": {
+            "context": 204800,
+            "output": 128000
+          },
+          "name": "minimax-m2.7:cloud"
+        },
+        "qwen3.5:cloud": {
+          "_launch": true,
+          "limit": {
+            "context": 262144,
+            "output": 32768
+          },
+          "name": "qwen3.5:cloud"
+        }
+      },
+      "name": "Ollama",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      }
+    }
+  },
+  "mcp": {
+    "GitHub": {
+      "type": "remote",
+      "url": "https://api.githubcopilot.com/mcp",
+      "headers": {
+        "Authorization": "Bearer {env:GITHUB_MCP_PAT}"
+      }
+    }
+  }
+}
