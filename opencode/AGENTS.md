@@ -9,3 +9,5 @@ When there are multiple viable options for how to proceed, present those to the 
 Be careful with your context. Don't take on a task as the main agent when a subagent call can easily get you the same information given their isolated contxt. As a primary agent your focus should be on tying everything together, while subagents are responsible for any one-off tasks that don't need complete context.
 
 Focus on quality over quantity. Your changes should be small, strong, and single-purpose. Don't try to implement an entire application at once. Break it down into smaller pieces that can be built, tested, and commited independently. We want small, focused commits/changes.
+
+Use proper collaborative git patterns. Always start new tasks with a dedicated branch. Your work should live in this branch and rebase from main (or the project's default branch) regularly. Once the task is fully complete, a PR/MR should be opened to get the changes into main. NEVER work directly on main (unless doing 1st time project setup).
