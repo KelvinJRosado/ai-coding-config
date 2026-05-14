@@ -9,7 +9,7 @@
     "prune": true
   },
   "default_agent": "plan",
-  "enabled_providers": ["opencode-go", "ollama"],
+  "enabled_providers": ["opencode-go", "ollama", "openai"],
   "model": "opencode-go/deepseek-v4-pro",
   "small_model": "opencode-go/deepseek-v4-flash",
   "agent": {
