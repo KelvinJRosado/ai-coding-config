@@ -1,0 +1,9 @@
+[
+  "pwd *",
+  "ls *",
+  "git status *",
+  "git diff *",
+  "find *",
+  "grep *",
+  "rg *"
+]
